@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Position Practice</title>
+
+    <style>
+
+        /* General styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            min-height: 2000px;
+        }
+
+        section {
+            margin: 40px;
+            padding: 20px;
+            border: 2px solid black;
+        }
+
+        .box {
+            width: 150px;
+            height: 100px;
+            padding: 10px;
+            background-color: lightblue;
+            border: 2px solid blue;
+        }
+
+
+        /* 1. STATIC */
+
+        .static-box {
+            position: static;
+        }
+
+
+        /* 2. RELATIVE */
+
+        .relative-box {
+            position: relative;
+
+            top: 30px;
+            left: 50px;
+        }
+
+
+        /* 3. ABSOLUTE */
+
+        .parent-box {
+            position: relative;
+
+            width: 400px;
+            height: 200px;
+
+            border: 3px solid green;
+        }
+
+        .absolute-box {
+            position: absolute;
+
+            top: 20px;
+            right: 20px;
+
+            background-color: lightgreen;
+        }
+
+
+        /* 4. FIXED */
+
+        .fixed-box {
+            position: fixed;
+
+            bottom: 20px;
+            right: 20px;
+
+            background-color: orange;
+            border: 2px solid red;
+        }
+
+
+        /* 5. STICKY */
+
+        .sticky-box {
+            position: sticky;
+
+            top: 0;
+
+            background-color: yellow;
+            border: 2px solid orange;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Position Practice</h1>
+
+
+    <!-- STATIC -->
+
+    <section>
+        <h2>1. Static</h2>
+
+        <div class="box static-box">
+            Static Box
+        </div>
+    </section>
+
+
+    <!-- RELATIVE -->
+
+    <section>
+        <h2>2. Relative</h2>
+
+        <div class="box relative-box">
+            Relative Box
+        </div>
+    </section>
+
+
+    <!-- ABSOLUTE -->
+
+    <section>
+        <h2>3. Absolute</h2>
+
+        <div class="parent-box">
+
+            Parent Box
+
+            <div class="box absolute-box">
+                Absolute Box
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FIXED -->
+
+    <section>
+        <h2>4. Fixed</h2>
+
+        <div class="box fixed-box">
+            Fixed Box
+        </div>
+
+    </section>
+
+
+    <!-- STICKY -->
+
+    <section>
+
+        <h2>5. Sticky</h2>
+
+        <div class="box sticky-box">
+            Sticky Box
+        </div>
+
+        <p>Scroll down and observe the sticky box.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+
+    </section>
+
+</body>
+</html>
